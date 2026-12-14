@@ -25,11 +25,11 @@
     <!-- Meta Tags Generated with https://metatags.io -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.9.1/fonts/remixicon.min.css">
     <link rel="stylesheet" href="css/index.css">
+    <script defer src="js/script.js"></script>
     <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
 
 
 </head>
-
 <body>
     <!------------------- Cabecera ------------------->
     <header class="header">
@@ -43,16 +43,17 @@
                 <li><a class="menu-link" href="#prices">Price</a></li>
                 <li><a class="menu-link" href="contact.html">Contact</a></li>
             </ul>
-            <a class="open__menu" href="#popup-menu"><i class="ri-menu-line"></i></a>
-            <div id="popup-menu">
-                <a class="close-popup" href="#"> <i class="ri-close-line"></i></a>
-                <ul class="popup-menu__nav anim-appear">
-                    <li><a class="heading-h2" href="index.html">Home</a></li>
-                    <li><a class="heading-h2" href="services.html">Services</a></li>
-                    <li><a class="heading-h2" href="about.html">About us</a></li>
-                    <li><a class="heading-h2" href="news.html">News</a></li>
+             <button id="trigger-menu" href="#popup-menu"><i class="ri-menu-line hamburger-menu"></i></button>
+
+           <div id="popup-menu" class="active">
+                <button class="close-popup" id="close-menu" href="#"><i class="ri-close-line"></i></button>
+                <ul class="popup-menu__nav">
+                    <li><a class="heading-h2" href="/index.html">Home</a></li>
+                    <li><a class="heading-h2" href="/services.html">Services</a></li>
+                    <li><a class="heading-h2" href="/about.html">About us</a></li>
+                    <li><a class="heading-h2" href="/news.html">News</a></li>
                     <li><a class="heading-h2" href="#prices">Price</a></li>
-                    <li><a class="heading-h2" href="contact.html">Contact</a></li>
+                    <li><a class="heading-h2" href="/contact.html">Contact</a></li>
                 </ul>
             </div>
         </nav>
